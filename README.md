@@ -4,7 +4,7 @@ NeutriFIT is a Flutter-based calorie counter and diet planner designed to help u
 
 ## 🔗 Important Links
 
-- **🌐 Live App:** [Open NeutriFIT](https://neutrifit-e4cec.web.app/)
+- **🌐 Live App:** [Open NeutriFIT](https://github.com/HarshKumar-404/FLUTTER-PROJECT-B5---Calorie-Counter-Diet-Planner/releases/download/v1.0.0/NeutriFIT.apk)
 - **📦 GitHub Repository:** [B5 – Calorie Counter & Diet Planner](https://github.com/HarshKumar-404/FLUTTER-PROJECT-B5---Calorie-Counter-Diet-Planner)
 - **🔥 Firebase Project Console:** [Open Firebase Console](https://console.firebase.google.com/project/neutrifit-e4cec/overview)
 
